@@ -1,8 +1,10 @@
 # 01 · Diretrizes Editoriais V5.0
 
-**Plano de Estudo Matemático · Documento normativo · Candidato experimental**
+**Plano de Estudo Matemático · Documento normativo · Definitivo e congelado**
 
-**Escopo.** Apostilas de formação matemática fundamental, da organização do material aprovado à leitura da edição composta. Este documento responde pela fidelidade, pela unidade e pela qualidade editorial. O [Documento 02](02_Sistema_Tecnico_e_Componentes_V5.0.md) especifica os meios técnicos. O [Documento 03](03_Producao_e_Validacao_V5.0.md) disciplina a execução e a mudança de estado. A adoção experimental não revoga normas do acervo nem altera edições anteriores.
+**Registro de aprovação e congelamento.** Em 26 de dezembro de 2026, após parecer favorável sobre a consolidação conjunta dos três documentos editoriais, o responsável pelo Plano autorizou a aprovação e a publicação desta revisão como norma definitiva da V5.0. O aceite é documental e não homologa automaticamente implementações, componentes, ferramentas ou materiais experimentais. Revisões posteriores exigem autorização e preservação da revisão aprovada.
+
+**Escopo.** Apostilas de formação matemática fundamental, da organização do material aprovado à leitura da edição composta. Este documento responde pela fidelidade, pela unidade e pela qualidade editorial. O [Documento 02](02_Sistema_Tecnico_e_Componentes_V5.0.md) especifica os meios técnicos. O [Documento 03](03_Producao_e_Validacao_V5.0.md) disciplina a execução e a mudança de estado. A aplicação destas diretrizes não revoga normas do acervo nem altera edições anteriores.
 
 ## 1. O que a edição deve tornar possível
 
@@ -10,18 +12,27 @@
 
 A unidade de leitura pode atravessar vários parágrafos, uma figura e uma prova. Uma mudança de recurso gráfico só se justifica se melhorar uma operação identificável, como confrontar casos, localizar uma hipótese ou acompanhar uma transformação. Se a leitura exige saltar continuamente entre caixas para recompor uma frase ou argumento, a composição falhou.
 
-O currículo decide a sequência de conhecimentos. A autoria matemática decide a progressão de rigor, os exemplos, as perguntas, as demonstrações e a suficiência das justificativas. A edição conserva esse percurso. A configuração provisória de 11 Macroestruturas e 64 Tópicos não determina o número de volumes nem a forma de cada unidade.
+O currículo decide a sequência de conhecimentos. A autoria matemática decide a progressão de rigor, os exemplos, as perguntas, as demonstrações e a suficiência das justificativas. A edição conserva esse percurso. A trilha aprovada de 11 Macroestruturas e 67 Tópicos não determina quantos volumes, páginas ou divisões físicas haverá.
 
 ## 2. Autoridade e limites da intervenção
 
-Para uma edição regida por este conjunto, prevalecem, em ordem, o conteúdo mestre autorizado, as diretrizes do 01, os contratos aplicáveis do 02 e os controles do 03. A autorização define quais arquivos e ações estão em escopo, independentemente da precedência editorial. O contrato particular escolhe entre alternativas permitidas e delimita a intervenção. Um precedente ajuda a resolver escolhas abertas. Nenhum precedente concede autorização para editar arquivos ou conteúdo. Uma incompatibilidade exige decisão explícita no nível em que surgiu.
+A precedência opera por competência. O núcleo aprovado e congelado em 26 de dezembro de 2026 estabelece os limites da intervenção.
 
-O Texto Mestre aprovado governa sua matéria. No ensaio, uma revisão experimental identificada pode ocupar esse lugar **apenas para o teste**, preservado seu estatuto. Teoria e prática respondem por seus respectivos textos. Se uma contradiz a outra, não há prioridade automática entre ambas. O registro técnico informa intenção e proveniência, sem integrar a apostila por padrão.
+| Autoridade | Decisão que a edição deve respeitar |
+|---|---|
+| [Plano de Estudo Matemático V5.0](../../referencias/v5.0/fontes/Plano_de_Estudo_Matematico_V5.0.md) | Documento-mãe. Governa finalidade formativa, currículo, fronteiras, responsabilidades e aprovação. Prevalece em caso de incompatibilidade. |
+| [Estruturas Canônicas V2.0](Estruturas_Canonicas_Plano_Matematico_V2.0.md) | Orientam a arquitetura matemática, as dependências e a articulação entre entrada, desenvolvimento e saída. |
+| [Diretrizes Teóricas V4.0](Diretrizes_Construcao_Texto_Teorico_Matematico_V4.0.md) | Regem construção de significados, exemplos, progressão do rigor, justificativas e auditoria da teoria. |
+| [Diretrizes Práticas V4.0](Diretrizes_Construcao_Texto_Pratico_Matematico_V4.0.md) | Regem engenharia das atividades, mobilização de recursos, ajuda, resoluções e auditoria da prática. |
+
+A arquitetura local concretiza essas decisões na unidade. Os Textos Mestres autorizados fixam o conteúdo e o percurso a materializar. Dentro desse limite aplicam-se os princípios do 01, os contratos técnicos pertinentes do 02 e os controles do 03. O Contrato de Produção Editorial seleciona alternativas permitidas e registra o alcance da autorização. A implementação executa essas escolhas. Um precedente informa escolhas abertas sem autorizar alterações. Se o meio impõe mudança de estratégia, hipótese, argumento ou exigência da tarefa, suspender a decisão afetada e resolver a incompatibilidade na camada responsável.
+
+O Texto Mestre aprovado governa sua matéria. Em ensaio expressamente autorizado, uma revisão experimental identificada como tal pode ocupar esse lugar **apenas para o teste**, preservado seu estatuto. Teoria e prática respondem por seus respectivos textos. Se uma contradiz a outra, não há prioridade automática entre ambas. O registro técnico informa intenção e proveniência, sem integrar a apostila por padrão.
 
 | Decisão | Limite editorial |
 |---|---|
 | Mudar de representação | É admissível compor uma fração a partir de LaTeX, alinhar etapas já escritas ou converter uma tabela em células semânticas. Conservar valores, ordem, pontuação, alcance e associações. |
-| Tornar uma relação visível | É admissível representar dados autorizados quando a correspondência é inequívoca e a tarefa não pede ao leitor que a construa. Uma figura nova que introduz condições ou inferências requer revisão de conteúdo. |
+| Tornar uma relação visível | É admissível materializar uma representação especificada pela autoria quando a correspondência é inequívoca e a tarefa não pede ao leitor que a construa. Uma figura nova que introduz condições ou inferências requer revisão de conteúdo. |
 | Mudar o enunciado | Alterar domínio, quantificador, hipótese, exemplo, nível de ajuda, posição de uma resposta, argumento ou resultado é intervenção autoral. Exige decisão na fonte. |
 | Resolver incerteza | Identificar passagem, leituras plausíveis e consequência. Bloquear a decisão afetada até esclarecimento. Corrigir na origem autorizada e propagar a revisão a todos os derivados atingidos. |
 
@@ -34,12 +45,12 @@ Preservar autoria, referências, créditos, indicação de adaptação e distin�
 | Escala | Função e consequência |
 |---|---|
 | Macroestrutura | Articula uma família de conhecimentos. Situa o Tópico na coleção e orienta a identificação da obra. |
-| Tópico | Unidade curricular preferencial de desenvolvimento e unidade editorial preferencial de consulta. Deve conservar identidade reconhecível através de eventuais volumes. |
+| Tópico | Unidade curricular principal e unidade editorial preferencial de consulta. Deve conservar identidade reconhecível através de eventuais volumes. |
 | Bloco | Subdivisão curricular eventual, com recorte matemático próprio previsto na fonte. Extensão gráfica isolada não justifica criá-lo. |
 | Parte | Movimento interno reconhecível, com ou sem Bloco. Pode organizar uma investigação ou mudança de perspectiva. Teoria e prática podem usar divisões diferentes. |
 | Seção | Recorte de leitura e localização dentro do percurso. Seu título pode orientar a página sem ocupar o índice do PDF. |
 
-A **unidade curricular** responde pelo conhecimento articulado. A **unidade de produção** delimita o trabalho que pode ser implementado e conferido de uma vez. A **unidade editorial** é o conjunto que o estudante recebe e consulta como obra coerente. Produzir a prática em outra etapa não cria outro Tópico. Uma página física tampouco cria uma seção.
+A **unidade curricular** responde pelo conhecimento articulado. A **unidade de produção** delimita o trabalho que pode ser redigido, resolvido, implementado e conferido de uma vez. A **unidade editorial** é o conjunto que o estudante recebe e consulta como obra coerente. Produzir a prática em outra etapa não cria outro Tópico. Uma página física tampouco cria uma seção.
 
 Preferir uma edição integrada quando a consulta entre explicação, tentativa e resolução for frequente e a navegação permanecer clara. Admitir volumes separados quando o uso independente, a impressão ou a extensão dificultar efetivamente a consulta. Dividir em uma transição matemática completa, preservar identificação comum, indicar onde o percurso continua e garantir que cada remissão localize o volume e o item corretos. Não repetir capítulos para compensar uma divisão ruim.
 
@@ -52,6 +63,12 @@ O espaçamento deve aproximar elementos dependentes e separar mudanças reais de
 A densidade é adequada quando se pode retornar à linha seguinte, distinguir índices e ler uma tabela sem ampliar desproporcionalmente a página. Mudanças de corpo, entrelinha, paleta ou largura devem responder a uma dificuldade observável e ser comparadas em páginas equivalentes de prosa, matemática e prática. O ganho em uma página não justifica perda sistemática em outras. Os valores de partida pertencem ao CSS identificado no 02.
 
 ## 5. Composição do raciocínio matemático
+
+**Função matemática → Representação → Fidelidade → Implementação.** Antes de escolher um componente, identificar quem deve realizar a operação.
+
+1. **Construída pela autoria.** Conservar os dados e também as relações, convenções, omissões deliberadas e ordem de apresentação. Conferir a equivalência de qualquer transposição.
+2. **Especificada pelo mestre.** A edição materializa a representação a partir de dados e convenções suficientes. Se duas leituras alteram o resultado ou as inferências possíveis, pedir decisão autoral.
+3. **Reservada ao estudante.** Se escolher ou construir a representação faz parte da questão, deixar essa decisão aberta. Até uma grade vazia pode entregar a estratégia. Aplicar o mesmo limite à descrição acessível, aos títulos e às remissões.
 
 - **Na frase.** Manter nela os símbolos que funcionam como palavras ou termos curtos. Respeitar pontuação, agrupamentos e vínculos entre variável e condição. Uma expressão destacada ainda pode completar a frase anterior.
 - **Em linha própria.** Isolar uma relação que pede leitura detida, comparação ou espaço vertical. Conservar próxima a preparação e, quando existente, a interpretação. Destaque tipográfico não atribui estatuto de teorema.
@@ -69,6 +86,8 @@ O texto deve indicar o que se consulta na representação sem duplicar todos os 
 **Texto Prático.** Manter a ordem e a graduação autorizadas. Dar identidade inequívoca a questões, subitens e materiais comuns. Reservar área de resposta quando a atividade exigir registro na folha. Permitir tentativa independente e acesso deliberado à resolução. Preservar a correspondência de números, dados e convenções no gabarito, mesmo quando a solução utiliza outra representação.
 
 Uma coluna realçada, uma legenda, o nome de um marcador ou uma descrição alternativa podem revelar a estratégia. Na questão 34 do ensaio, a matriz de marcas e pontos é dado do problema. Colorir a coluna decisiva acrescentaria uma pista. Já na resolução, um destaque pode explicar uma escolha efetivamente justificada no mestre. Este critério vale para qualquer suporte.
+
+**Precedente do Tópico 1.1.** O registro do ensaio descreve quatro Partes em fluxo contínuo, com a investigação da soma retomada até a caracterização final. As justificativas por exaustão de 25 e 39 permaneceram em prosa. As tabelas integraram a leitura onde era preciso cruzar dados, com espaço para a tentativa em 3 e marcas uniformes em 34. Exercícios e resoluções ficaram em regiões distintas, ligadas pela numeração. O critério transferível é reunir o que precisa ser lido em conjunto e permitir pausas nas demais etapas. A distribuição dessas páginas não define um modelo nem demonstra ganho de aprendizagem.
 
 ## 7. Reutilização e alcance das decisões
 
