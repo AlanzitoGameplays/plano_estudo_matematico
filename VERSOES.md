@@ -1,3 +1,70 @@
+# Registro de versões — Plano de Estudo Matemático
+
+## 1. Finalidade e convenções
+
+Este registro conserva marcos recuperáveis. Consulte as [autoridades vigentes](README.md) para decidir o que rege cada trabalho e o [roteiro operacional](AGENTS.md) para executá-lo. A manutenção autorizada deste índice acompanha decisões relevantes, sem exigir uma entrada por commit ou novo congelamento normativo.
+
+A versão **global** identifica a geração curricular. A versão **normativa** identifica a revisão de uma autoridade especializada. A versão **de artefato** identifica uma arquitetura, mestre, componente, implementação ou edição. As numerações podem evoluir independentemente. O ato de aprovação delimita objeto e finalidade. Publicação, integração em Git e presença de arquivos são evidências de disponibilidade.
+
+## 2. Versões globais
+
+| Geração | Marco recuperável |
+|---|---|
+| [3.1](referencias/V3.1/) | Referências históricas e registros dos Blocos III e IV transcritos na seção 7. |
+| [4.0](referencias/V4.0/) | Plano anterior e [normas históricas](regras/v4.0/), preservados em sua organização própria. |
+| [5.0](referencias/v5.0/fontes/Plano_de_Estudo_Matematico_V5.0.md) | Programa de Formação Matemática Fundamental. Documento-mãe aprovado e congelado em 26/12/2026, com 11 Macroestruturas e 67 Tópicos. |
+
+## 3. Autoridades definitivas da V5.0
+
+Cada linha registra uma autoridade aprovada, definitiva e congelada para a geração V5.0. O título abre o caminho corrente. O identificador abre a cópia permanente no commit correspondente.
+
+| Autoridade e versão | Geração | Aprovação | Estatuto | Revisão aprovada |
+|---|---|---|---|---|
+| [Plano de Estudo Matemático V5.0](referencias/v5.0/fontes/Plano_de_Estudo_Matematico_V5.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [9965e1a5d6](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/9965e1a5d6cad91cf96f87fb17a270dd9381dc93/referencias/v5.0/fontes/Plano_de_Estudo_Matematico_V5.0.md) |
+| [Estruturas Canônicas do Plano de Estudo Matemático V2.0](regras/v5.0/Estruturas_Canonicas_Plano_Matematico_V2.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [e10a0bf004](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/e10a0bf0045b03495696848f303213a62ce548ff/regras/v5.0/Estruturas_Canonicas_Plano_Matematico_V2.0.md) |
+| [Diretrizes de Construção do Texto Teórico Matemático V4.0](regras/v5.0/Diretrizes_Construcao_Texto_Teorico_Matematico_V4.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [2eaad71130](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/2eaad71130666d53e9d7f3accf8b11d94926890d/regras/v5.0/Diretrizes_Construcao_Texto_Teorico_Matematico_V4.0.md) |
+| [Diretrizes de Construção do Texto Prático Matemático V4.0](regras/v5.0/Diretrizes_Construcao_Texto_Pratico_Matematico_V4.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [730a1333e8](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/730a1333e856603d252e4ee95a2fbee288d4b273/regras/v5.0/Diretrizes_Construcao_Texto_Pratico_Matematico_V4.0.md) |
+| [01 · Diretrizes Editoriais V5.0](regras/v5.0/01_Diretrizes_Editoriais_V5.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [abc5e5fbb0](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/regras/v5.0/01_Diretrizes_Editoriais_V5.0.md) |
+| [02 · Sistema Técnico e Componentes V5.0](regras/v5.0/02_Sistema_Tecnico_e_Componentes_V5.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [abc5e5fbb0](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/regras/v5.0/02_Sistema_Tecnico_e_Componentes_V5.0.md) |
+| [03 · Produção e Validação V5.0](regras/v5.0/03_Producao_e_Validacao_V5.0.md) | V5.0 | 26/12/2026 | Definitivo e congelado | [abc5e5fbb0](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/regras/v5.0/03_Producao_e_Validacao_V5.0.md) |
+
+O [ato conjunto do Sistema Editorial](https://github.com/AlanzitoGameplays/plano_estudo_matematico/commit/abc5e5fbb05b0707e6260600128f99d1e35ad2b9) abrange os documentos 01, 02 e 03. A publicação anterior de candidatos e a organização dos arquivos por geração não anteciparam esse aceite. A decisão abrange os documentos, sem homologar automaticamente ferramentas ou aprovar a edição experimental.
+
+## 4. Marcos experimentais
+
+### V5.0 · Macroestrutura 1 · Tópico 1.1 — Linguagem e Lógica Matemática
+
+**26/12/2026 · Candidato editorial experimental com validação bloqueada.** O [Registro de Produção e Validação Experimental](referencias/v5.0/topico_experimental/Registro_de_Producao_e_Validacao_Experimental_V5.0.md) identifica as revisões, dependências, controles e limites da inspeção.
+
+- **Mestres.** Os [textos teórico e prático e o registro técnico](referencias/v5.0/topico_experimental/fontes/) pertencem ao ensaio. Não há aprovação definitiva dos mestres nesse registro.
+- **Derivados.** A [edição experimental](referencias/v5.0/topico_experimental/) reúne HTML, CSS e PDF de 29 páginas A4. Emissão oficial documentada em Windows 11, build 26200, Google Chrome 159.0.8154.59. Teoria nas páginas 2–14, exercícios nas 15–21 e gabarito nas 22–29.
+- **Bloqueio matemático.** O fechamento excedente `\Bigr]` na Parte IV, linha 433 do [mestre teórico](referencias/v5.0/topico_experimental/fontes/Texto_Teorico_Topico_1.1_Linguagem_e_Logica_Matematica_V5.0_Experimental.md), chegou à página 12. O fechamento da linha 501 tem abertura correspondente. O registro prevê decisão autoral, recomposição, reemissão e nova conferência. Os pareceres técnico e editorial favoráveis ao ensaio não encerram essa pendência.
+- **Alcance.** O ensaio não estabeleceu eficácia pedagógica nem promoveu componentes.
+
+## 5. Infraestrutura técnica
+
+| Objeto | Situação documentada na revisão de consolidação |
+|---|---|
+| B1 · Base V1.0 | [HTML](ferramentas/base/Plano_Matematico_Base_V1.0.html) e [CSS](ferramentas/base/Plano_Matematico_Base_V1.0.css) existentes. Paginador JavaScript utilizado no ensaio. Revisão protegida, sem homologação universal para a V5.0. |
+| Implementação local | MathML com `data-tex` e CSS sob `.piloto` observados em 1.1. A reutilização compartilhada requer decisão própria. |
+| [Gerador BAT](ferramentas/GERAR_PDF_PADRAO_V4_CORRIGIDO_90S.bat) | Utilização documentada na emissão oficial. O PDF produzido ainda depende dos controles da edição. |
+| Conversão e conferência | `compor.py` e `conferir.py` têm identificadores no registro, mas estão ausentes da árvore examinada. Reemitir a partir dos derivados preservados é distinto de reconstruir a conversão e repetir integralmente os testes originais. |
+| Evolução | Base V2.0, conversor geral e mecanismos futuros de prontidão permanecem propostas. |
+
+Referências de controle — [Sistema Técnico e Componentes](regras/v5.0/02_Sistema_Tecnico_e_Componentes_V5.0.md), especialmente §6, e [Produção e Validação](regras/v5.0/03_Producao_e_Validacao_V5.0.md), §§9–10. Uma homologação técnica futura deve identificar implementação, versão, condições testadas, alcance e decisão de aceite.
+
+## 6. Textos Mestres e edições definitivas
+
+Na revisão de consolidação, este registro não atesta mestre ou edição definitiva de Tópico da V5.0. Para cada aceite futuro, identificar geração, Macroestrutura, Tópico, objeto, versão, estatuto, data, decisão e revisão recuperável. Vincular dependências e evidências pertinentes por referência, evitando duplicação.
+
+Distinguir o aceite de cada mestre do congelamento da edição. Para esta, vincular mestres aprovados, recursos e ferramentas efetivos, ambiente, derivados, registro de validação e decisão explícita do responsável. Em reabertura autorizada, conservar o marco anterior e ligar a revisão sucessora ao motivo e ao alcance da mudança.
+
+## 7. Histórico preservado
+
+**Geração 3.1.** Transcrição do [registro anterior](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/VERSOES.md). Os diretórios [Bloco III](macroestrutura-1/topico-1.1-logica/bloco-03/) e [Bloco IV](macroestrutura-1/topico-1.1-logica/bloco-04/) facilitam a localização. A entrada do Bloco III não especifica versão ou arquivos. As duas entradas carecem de data e commit de aprovação. Preservam-se os estados declarados, sem estendê-los a outros materiais.
+
+---
+
 # Registro de Versões — Plano de Estudo Matemático 3.1
 
 Este arquivo registra versões congeladas, marcos editoriais e artefatos definitivos do projeto.
