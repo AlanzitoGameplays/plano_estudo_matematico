@@ -52,7 +52,9 @@ O documento-mãe estabelece os compromissos comuns. Cada norma especializada reg
   - [v5.0/fontes/](referencias/v5.0/fontes/) — documento-mãe definitivo.
   - [v5.0/topico_experimental/](referencias/v5.0/topico_experimental/) — edição experimental e registro de produção. A subpasta [fontes/ do experimento](referencias/v5.0/topico_experimental/fontes/) contém os dois textos experimentais e o Registro Técnico da prática.
   - [V3.1/](referencias/V3.1/) e [V4.0/](referencias/V4.0/) — referências das gerações anteriores.
-- [macroestrutura-1/](macroestrutura-1/) — apostilas históricas de [lógica](macroestrutura-1/topico-1.1-logica/), [conjuntos](macroestrutura-1/topico-1.2-conjuntos/) e [conjuntos numéricos e intervalos](macroestrutura-1/topico-1.3-conjuntos-numericos-intervalos/). Os códigos pertencem aos percursos de origem.
+- [macroestruturas/](macroestruturas/)
+  - [v4.0/macroestrutura-1/](macroestruturas/v4.0/macroestrutura-1/) — apostilas históricas de [lógica](macroestruturas/v4.0/macroestrutura-1/topico-1.1-logica/), [conjuntos](macroestruturas/v4.0/macroestrutura-1/topico-1.2-conjuntos/) e [conjuntos numéricos e intervalos](macroestruturas/v4.0/macroestrutura-1/topico-1.3-conjuntos-numericos-intervalos/). Os códigos pertencem aos percursos de origem.
+  - [v5.0/macroestrutura_01/topico_1-1/fontes/](macroestruturas/v5.0/macroestrutura_01/topico_1-1/fontes/) — produção definitiva da V5.0; contém o Texto Mestre Teórico aprovado do Tópico 1.1.
 - [ferramentas/](ferramentas/) — [Base V1.0](ferramentas/base/) e [gerador de PDF](ferramentas/GERAR_PDF_PADRAO_V4_CORRIGIDO_90S.bat).
 
 O repositório bibliográfico [AlanzitoGameplays/plano_estudo_matematico_corpus](https://github.com/AlanzitoGameplays/plano_estudo_matematico_corpus) organiza os acervos teórico, prático e formativo. O catálogo localiza exemplares. Para incorporar uma contribuição é preciso acessar o conteúdo, identificar a edição e verificar a passagem ou o problema utilizado.
@@ -65,7 +67,7 @@ A autoria preserva em Markdown e LaTeX o conteúdo que a edição deve materiali
 
 ## Estado do projeto
 
-As sete autoridades foram aprovadas e congeladas em **26 de dezembro de 2026**. O [Tópico 1.1 — Linguagem e Lógica Matemática](referencias/v5.0/topico_experimental/Registro_de_Producao_e_Validacao_Experimental_V5.0.md) permanece candidato editorial experimental com validação bloqueada por um delimitador excedente no mestre teórico. O ensaio documenta uma produção possível. A eficácia pedagógica permanece por avaliar.
+As sete autoridades foram aprovadas e congeladas em **26 de dezembro de 2026**. O [Texto Mestre Teórico definitivo do Tópico 1.1 — Linguagem e Lógica Matemática](macroestruturas/v5.0/macroestrutura_01/topico_1-1/fontes/Texto_Teorico_Topico_1.1_Linguagem_e_Logica_Matematica_V5.0.md) foi aprovado em 27 de dezembro de 2026. A prática e a edição definitivas ainda não foram aprovadas. A [edição experimental preservada](referencias/v5.0/topico_experimental/Registro_de_Producao_e_Validacao_Experimental_V5.0.md) permanece candidata editorial experimental com validação bloqueada por um delimitador excedente em seu mestre teórico histórico. O ensaio documenta uma produção possível. A eficácia pedagógica permanece por avaliar.
 
 B1 e o gerador existem. O uso experimental não confere homologação geral à Base. Base V2.0, conversor geral e mecanismos futuros de prontidão permanecem propostas na revisão examinada.
 

@@ -55,13 +55,19 @@ Referências de controle — [Sistema Técnico e Componentes](regras/v5.0/02_Sis
 
 ## 6. Textos Mestres e edições definitivas
 
-Na revisão de consolidação, este registro não atesta mestre ou edição definitiva de Tópico da V5.0. Para cada aceite futuro, identificar geração, Macroestrutura, Tópico, objeto, versão, estatuto, data, decisão e revisão recuperável. Vincular dependências e evidências pertinentes por referência, evitando duplicação.
+Na revisão de consolidação, este registro ainda não atestava mestre ou edição definitiva de Tópico da V5.0. Os aceites posteriores são registrados abaixo. Para cada aceite futuro, identificar geração, Macroestrutura, Tópico, objeto, versão, estatuto, data, decisão e revisão recuperável. Vincular dependências e evidências pertinentes por referência, evitando duplicação.
 
 Distinguir o aceite de cada mestre do congelamento da edição. Para esta, vincular mestres aprovados, recursos e ferramentas efetivos, ambiente, derivados, registro de validação e decisão explícita do responsável. Em reabertura autorizada, conservar o marco anterior e ligar a revisão sucessora ao motivo e ao alcance da mudança.
 
+### V5.0 · Macroestrutura 1 · Tópico 1.1 — Linguagem e Lógica Matemática
+
+**27/12/2026 · Texto Mestre Teórico definitivo e congelado.** [Arquivo aprovado](macroestruturas/v5.0/macroestrutura_01/topico_1-1/fontes/Texto_Teorico_Topico_1.1_Linguagem_e_Logica_Matematica_V5.0.md). Revisão de artefato V5.0, identificada pelo blob Git `07bbe8abbab43c3ae29d27ae1b2b4be7444ae1a8`. Aceite autorizado pelo responsável após conferência da aderência à arquitetura aprovada, da matemática, da continuidade didática e da integridade dos delimitadores. A aprovação restringe-se ao mestre teórico; não aprova automaticamente a prática ou a edição definitiva. O precedente experimental permanece preservado e com seu estatuto histórico.
+
+**Organização por geração (27/12/2026).** A antiga árvore `macroestrutura-1/` foi transferida integralmente para [macroestruturas/v4.0/macroestrutura-1/](macroestruturas/v4.0/macroestrutura-1/), mantendo os arquivos e a estrutura interna. As referências históricas conservam seu contexto de origem.
+
 ## 7. Histórico preservado
 
-**Geração 3.1.** Transcrição do [registro anterior](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/VERSOES.md). Os diretórios [Bloco III](macroestrutura-1/topico-1.1-logica/bloco-03/) e [Bloco IV](macroestrutura-1/topico-1.1-logica/bloco-04/) facilitam a localização. A entrada do Bloco III não especifica versão ou arquivos. As duas entradas carecem de data e commit de aprovação. Preservam-se os estados declarados, sem estendê-los a outros materiais.
+**Geração 3.1.** Transcrição do [registro anterior](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/abc5e5fbb05b0707e6260600128f99d1e35ad2b9/VERSOES.md). Os diretórios [Bloco III](macroestruturas/v4.0/macroestrutura-1/topico-1.1-logica/bloco-03/) e [Bloco IV](macroestruturas/v4.0/macroestrutura-1/topico-1.1-logica/bloco-04/) facilitam a localização. A entrada do Bloco III não especifica versão ou arquivos. As duas entradas carecem de data e commit de aprovação. Preservam-se os estados declarados, sem estendê-los a outros materiais.
 
 ---
 
