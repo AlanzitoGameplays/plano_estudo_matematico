@@ -4,8 +4,8 @@
 **Macroestrutura 1:** Linguagem, Lógica e Raciocínio Matemático  
 **Natureza:** arquitetura matemática integrada e documento de transferência entre os projetos de autoria teórica e prática  
 **Estatuto:** arquitetura consolidada e autorizada como base de produção, em 31 de dezembro de 2026  
-**Revisão do documento:** 1 — formalização anterior à autoria dos Textos Mestres  
-**Sincronização com o Texto Mestre Teórico de 1.2:** a realizar após sua aprovação.
+**Revisão do documento:** 2 — sincronização arquitetônica com o mestre teórico definitivo, em 1 de janeiro de 2027  
+**Sincronização com o Texto Mestre Teórico de 1.2:** concluída; base de transferência para a autoria prática (ver §26).
 
 ---
 
@@ -21,7 +21,7 @@ O Plano rege o currículo e a governança; as Estruturas Canônicas regem a arqu
 
 Repositório de produção: [plano_estudo_matematico](https://github.com/AlanzitoGameplays/plano_estudo_matematico). Repositório bibliográfico: [plano_estudo_matematico_corpus](https://github.com/AlanzitoGameplays/plano_estudo_matematico_corpus).
 
-Revisão de partida consultada: branch main, commit 18ccb20222e7e53659857b15d6a353ad681c67bb. Os caminhos abaixo são relativos à raiz do repositório de produção.
+Revisão de partida da formalização: branch main, commit 18ccb20222e7e53659857b15d6a353ad681c67bb. A revisão 1 foi publicada no commit b5c36c0d31df69f9de421eb612cc47f99411d8de (blob 767ddccf57f7e4ea552ed0ed49af1fcf6fb67779). A revisão 2 parte do commit d28138021ad4c5a1ebb08f9b716d1656273fd018. Os caminhos abaixo são relativos à raiz do repositório de produção.
 
 | Documento | Caminho | Competência |
 |---|---|---|
@@ -370,7 +370,7 @@ As representações poderão usar fichas, tabelas das mudanças e sequências de
 
 ## 15. Contrato de entrada prático e refinamento
 
-A arquitetura abaixo orienta a produção, mas não atesta que o futuro mestre teórico de 1.2 já disponibilizou todos os recursos. Antes de redigir a prática definitiva, conferir a versão aprovada do mestre e sincronizar este arquivo com seus conteúdos efetivos, seus exemplos e o grau de exigibilidade das justificações.
+A arquitetura abaixo orienta a produção à luz do Texto Mestre Teórico definitivo e congelado em 01/01/2027. A correspondência foi estabelecida no §26: o núcleo contratado está disponível, sem necessidade de reabrir a arquitetura ou a teoria. Consultar a revisão exata ali identificada e refinar as atividades de acordo com os conteúdos efetivos, exemplos já resolvidos e exigibilidade das justificações. A sincronização não aprova antecipadamente as atividades ainda não produzidas.
 
 Recuperar seletivamente 1.1 quando for necessário para controlar a validade, a direção de uma condicional, a negação, a escolha de testemunha ou a generalidade. Não repetir o curso de lógica proposicional. A teoria não deve antecipar todas as estratégias dos exercícios.
 
@@ -386,7 +386,7 @@ Recuperar funcionalmente as questões 22 e 27 de 1.1: consequência proposiciona
 
 Estabilizar a produção de provas elementares. Iniciar, quando pertinente, com argumentos parcialmente construídos e progredir para demonstrações independentes. Utilizar objeto arbitrário, definições, provas diretas, cobertura de casos, caracterizações em duas direções, existência e unicidade.
 
-Uma sequência candidata de retirada de apoio: completar uma consequência de $n=2k+1$; demonstrar diretamente que a diferença de dois ímpares é par; investigar sem método indicado se o produto de três inteiros consecutivos pode ser ímpar. Os enunciados definitivos e sua posição dependerão da teoria efetiva e da dificuldade auxiliar.
+Uma sequência candidata de retirada de apoio: completar uma consequência de $n=2k+1$; demonstrar diretamente que a diferença de dois ímpares é par; investigar sem método indicado se o produto de três inteiros consecutivos pode ser ímpar. Os enunciados definitivos e sua posição dependerão da dificuldade auxiliar e da novidade do trabalho em relação aos exemplos efetivamente resolvidos no mestre (ver §26).
 
 ### Movimento III — Escolher e transformar estratégias
 
@@ -451,7 +451,9 @@ Se houver lacuna, distinguir uma solução-modelo que escolheu método futuro, u
 
 ## 20. Programa de investigação
 
-As fontes abaixo foram selecionadas na discussão arquitetônica como referências prioritárias ou complementares. Sua enumeração não certifica consulta integral nem contribuição efetivamente incorporada. A autoria deverá conferir as edições e seções no exemplar real, sem confundir apontador Git LFS, catálogo ou sumário com acesso ao conteúdo.
+As fontes abaixo foram selecionadas na discussão arquitetônica como referências prioritárias ou complementares. O mestre definitivo identifica contribuições nas linhas 645–655; o §26 registra o que consta da exposição, sem certificar reconsulta independente. A autoria prática deverá conferir as edições e seções no exemplar real, sem confundir apontador Git LFS, catálogo ou sumário com acesso ao conteúdo.
+
+Vias de acesso ao corpus: GitHub (§2) e [Google Drive](https://drive.google.com/drive/folders/1WOdCIrRbiyK_q8RRn0op2mPs9KRUXeYB), com [núcleo teórico](https://drive.google.com/drive/folders/1U_Lw4ANBjpJ8Wjp5cb44HWObBrJZHiPV), [prático](https://drive.google.com/drive/folders/15kVcGSjQrbB5pVd4BUytvjSR93zBLT7F) e [formativo](https://drive.google.com/drive/folders/18SwD5WOrMlXaGjG6tJDoshkdoe63j2-3). Se o GitHub devolver ponteiros LFS, procurar o exemplar no Drive ou nas cópias disponíveis no ambiente. A localização previamente confirmada das pastas não comprova leitura dos PDFs.
 
 | Fonte | Recorte a investigar | Função |
 |---|---|---|
@@ -494,8 +496,8 @@ Não criar uma seção ou arquivo obrigatório “Visual para HTML”. Markdown 
 1. Conferir as autoridades, o escopo de 1.2 e os mestres definitivos de 1.1.
 2. Investigar as fontes pertinentes e estabelecer os conhecimentos auxiliares legítimos.
 3. Produzir um único Texto Mestre Teórico integrado, guiado por um Prompt-Mestre do Tópico.
-4. Auditar e submeter o mestre à aprovação; registrar sua revisão exata.
-5. Sincronizar este documento com o mestre efetivamente aprovado, incluindo âncoras de conteúdo, diferenças e eventuais dependências.
+4. Auditar e submeter o mestre à aprovação; registrar sua revisão exata — concluído em 01/01/2027.
+5. Sincronizar este documento com o mestre efetivamente aprovado, incluindo âncoras de conteúdo, diferenças e eventuais dependências — concluído nesta revisão (§26).
 6. Transferir a arquitetura atualizada e o mestre teórico ao projeto prático; refinar o plano de atividades e elaborar um único Prompt-Mestre prático.
 7. Produzir e resolver integralmente a prática, auditar a integração e submeter o mestre prático à aprovação.
 8. Materializar a apostila, aplicar o contrato editorial, emitir e validar, mediante autorização própria.
@@ -525,18 +527,19 @@ Testes finitos e tabelas podem auxiliar a auditoria, mas não substituem argumen
 
 | Objeto | Estado nesta revisão |
 |---|---|
-| Arquitetura de 1.2 | Consolidada para orientar a produção. |
-| Texto Teórico de 1.2 | A produzir, auditar e aprovar. |
-| Sincronização com o mestre teórico | A realizar após o aceite do mestre. |
-| Texto Prático e Gabarito Comentado | A produzir após refinamento à luz do mestre aprovado. |
-| Edição integrada | Posterior aos mestres autorizados. |
+| Arquitetura de 1.2 | Consolidada em 31/12/2026; revisão 2 sincronizada em 01/01/2027. |
+| Texto Teórico de 1.2 | Definitivo e congelado em 01/01/2027; commit d28138021ad4c5a1ebb08f9b716d1656273fd018. |
+| Sincronização com o mestre teórico | Concluída (§26). |
+| Texto Prático e Gabarito Comentado | A produzir, resolver, auditar e aprovar; arquitetura disponível para transferência. |
+| Edição integrada | Posterior à aprovação dos dois mestres. |
 
 Pasta de fontes: macroestruturas/v5.0/macroestrutura_01/topico_1-2/fontes/.
 
-Nomes previstos para as entregas (não representam arquivos existentes):
+Arquivos centrais:
 
-- Texto_Teorico_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md
-- Texto_Pratico_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md
+- Texto_Teorico_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md — publicado e congelado.
+- Arquitetura_Matematica_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md — este documento, revisão 2.
+- Texto_Pratico_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md — nome previsto, ainda não publicado.
 
 Preservar o histórico e os materiais de 1.1. Não modificar as sete autoridades, a infraestrutura ou os materiais históricos nesta intervenção.
 
@@ -544,9 +547,113 @@ Preservar o histórico e os materiais de 1.1. Não modificar as sete autoridades
 
 Este documento segue a convenção instituída em 1.1: uma arquitetura matemática integrada em Markdown por Tópico, armazenada junto aos mestres e compartilhada entre os projetos. Não produzir arquiteturas paralelas incompatíveis.
 
-Após a aprovação do Texto Teórico de 1.2, acrescentar a referência à revisão exata, o mapa das passagens correspondentes aos conteúdos contratados e os refinamentos exigidos pela teoria efetiva. Distinguir decisões aprovadas, escolhas autorais já realizadas e sugestões de prática. Preservar a revisão anterior por Git.
+A revisão 2 incorpora no §26 a referência à revisão exata do mestre aprovado, o mapa de correspondência e os refinamentos decorrentes da teoria efetiva. Distingue decisões aprovadas, escolhas autorais realizadas e sugestões de prática. A revisão anterior permanece recuperável pelo commit indicado no §2. Encaminhar à autoria prática este documento e o mestre integral, não apenas um resumo.
 
 Se a prática revelar uma lacuna real, identificar a passagem, o impacto e a menor intervenção suficiente; encaminhar a questão à autoria responsável. Não alterar silenciosamente o contrato ou o mestre aprovado. Toda alteração substantiva exige decisão autorizada e conferência das dependências. A aprovação final pertence ao responsável do Plano.
+
+## 26. Sincronização com o Texto Teórico definitivo e orientação à autoria prática
+
+### 26.1. Referência e alcance
+
+**Aprovação e congelamento do mestre teórico:** 01/01/2027.  
+**Commit:** d28138021ad4c5a1ebb08f9b716d1656273fd018.  
+**Blob Git:** f56c4f35feba7efd463014356dd6f84207400bbd.  
+**Cópia permanente:** [Texto Mestre Teórico aprovado](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/d28138021ad4c5a1ebb08f9b716d1656273fd018/macroestruturas/v5.0/macroestrutura_01/topico_1-2/fontes/Texto_Teorico_Topico_1.2_Argumentacao_Demonstracao_e_Refutacao_V5.0.md).
+
+A correspondência confirma a realização dos quatro movimentos teóricos e dos resultados contratados. Não se identifica lacuna arquitetônica que exija reabertura antes da autoria prática. Mantêm-se as quatro Partes, os cinco movimentos práticos, a unidade sem Blocos, os contratos, as fronteiras e os graus de compromisso curricular. Os exemplos candidatos dos §§10–16 permanecem sugestões de implementação, não questões obrigatórias.
+
+A aprovação do mestre possui registro próprio em VERSOES.md, com conferências estruturais e finitas complementares. A presente sincronização não repete essa auditoria: não executa novos testes computacionais, não reconsulta integralmente as referências externas, não valida edição HTML/CSS/PDF nem avalia aprendizagem efetiva.
+
+### 26.2. Mapa de correspondência
+
+Os intervalos de linhas referem-se exclusivamente à revisão congelada identificada acima. Os títulos facilitam a localização na visualização renderizada. A correspondência não exige espelhar a subdivisão teórica na prática.
+
+| Contrato arquitetônico | Passagem no mestre | Conhecimento efetivamente disponível |
+|---|---|---|
+| §10.1 — estrutura do argumento | I, “Três verdades e um passo em falso”; “O que é preciso conservar numa inferência”, linhas 14–47 | Premissas, hipótese temporária, conclusão, inferência, validade, solidez; forma inválida com conclusão verdadeira. |
+| §10.2 — consequência e inferência | I, linhas 49–109 | Consequência de premissas finitas e tautologia; validade vacuosa; forma proposicional versus propriedades do domínio; regras selecionadas, falácias e painel de entradas e luz. |
+| §10.3 — quantificadores | I, “Escolher um objeto e responder por todos”, linhas 111–121 | Instanciação universal, objeto arbitrário, testemunha nomeada sem escolha ilegítima e dependência. |
+| §10.4 — estatuto dos resultados | I, “Onde uma demonstração começa”, linhas 123–133 | Definição, axioma, resultado admitido, teorema, lema, corolário, conjectura; definição não implica existência. |
+| §11.1 — prova direta | II, linhas 138–198 | Cartão central em comprimento ímpar, prova direta geral, representação independente de ímpares, construção de testemunha e paridade inclusive de negativos. |
+| §11.2 — descoberta e justificação | II, “Até onde podemos raciocinar de trás para a frente?”, linhas 200–218 | Condição suficiente como meta; maior de duas parcelas; garantia ótima de 11 para soma maior que 20 entre inteiros. |
+| §11.3 — casos | II, linhas 220–234 | Lema do fator par, produto de consecutivos, corolário da paridade de n²+n; cobertura, sobreposição, empate, simetria legítima. |
+| §11.4 — caracterizações | II, linhas 236–248 | Cartão central exatamente para comprimentos ímpares; inteiro ímpar exatamente quando é soma de dois consecutivos. |
+| §11.5 — existência e unicidade | II, linhas 250–276 | Unicidade da representação ordenada por consecutivos; no máximo uma versus exatamente uma; procedimento de construção, três cartões, garantia versus identificação. |
+| §§11.5 e 13.2 — verificação | II, “Quando só resta uma possibilidade”, linhas 278–296 | Nove figuras: escolhas forçadas não bastam para existência; hipótese modificada incompatível; conferência da solução candidata. |
+| §§12.1 e 12.3 — contraposição e comparação | III, linhas 303–350 | Paridade do inteiro a partir do quadrado; contrapositiva, recíproca, inversa, negação; prova direta alternativa e dependências. |
+| §§12.2–12.3 — contradição | III, linhas 352–430 | Ordem estrita, aumento entre vizinhos, ciclo de cinco cartões, impossibilidade de lista finita completa de dobros positivos; controle da hipótese descartada. |
+| §13.1 — refutação | IV, linhas 435–451 | Contraexemplo admissível, hipótese satisfeita e conclusão violada; fronteiras inteiras, inexistência e quantificação alternada. |
+| §13.2 — diagnóstico e reparação | IV, linhas 453–483 | Prova inválida de resultado verdadeiro; tentativa inconclusiva; cancelamento nulo, reversibilidade, circularidade, testemunhas incompatíveis; falta de garantia versus impossibilidade. |
+| §13.3 — reformulação | IV, linhas 485–514 | Média dos extremos: conjectura falsa, hipótese suficiente de passos constantes, critério exato de igualdade dos aumentos totais e construção de exemplos. |
+| §§14.1–14.2 — possibilidade | IV, linhas 516–583 | Jogo das fichas: regras, casos de movimento, soma de variações, invariante, necessidade, suficiência, pares disjuntos, zero movimentos e uma ficha. |
+| §14.5 — investigação complementar | IV, linhas 585–589 | Quadro de números: substituir dois números por sua soma menos um; invariante soma menos número de termos. |
+| §14.3 — otimalidade | IV, linhas 591–609 | Limite inferior, construção que o atinge e condição de igualdade: cada movimento de uma solução ótima para alvo todo claro elimina duas escuras. |
+| §14.4 — alvo arbitrário | IV, linhas 611–639 | Discordâncias por posição, não diferença dos totais; critério de possibilidade, mínimo, construção, casos de fronteira. |
+| §§3 e 8 — continuidade | IV, linhas 641–643 | Suficiência das razões, elemento arbitrário, contraexemplo e duas direções como preparação de 1.3. |
+
+Ler uma prova não equivale a dominar sua produção. A prática deverá tornar observáveis a reconstrução, a produção e a seleção autônoma dos mecanismos que a teoria tornou disponíveis. Os horizontes não são requisitos de saída.
+
+### 26.3. Escolhas autorais realizadas e implicações para a prática
+
+| Desenvolvimento efetivo | Implicação para a autoria |
+|---|---|
+| Painel de entradas e luz, premissas incompatíveis | Variar formas inferenciais e distinguir conclusões possíveis de garantidas. |
+| Cartão central e representação por consecutivos | Construir provas de duas direções e unicidade em situações novas; controlar casos extremos. |
+| Garantia ótima sobre a maior parcela | Investigar limites garantidos e exemplos que impedem fortalecê-los; não reduzir otimalidade ao jogo das fichas. |
+| Nove figuras | Separar candidato forçado, existência, unicidade e verificação das restrições; investigar sistemas com zero, uma ou várias soluções. |
+| Duas provas sobre paridade do quadrado | Comparar mecanismos e dependências, não somente extensão; evitar pedir apenas a repetição das duas provas lidas. |
+| Aumento entre vizinhos, ciclo e lista finita | Variar os contextos da contradição; não pressupor teoria dos grafos ou indução; controlar hipóteses temporárias. |
+| Cancelamento, circularidade, testemunhas | Diagnosticar passos localmente corretos em cadeias insuficientes ou circulares; explicar precisamente a primeira falha. |
+| Média dos extremos | Passar de refutação a condição suficiente e depois a critério exato; distinguir reparação de prova de mudança de enunciado. |
+| Fichas e quadro de números | Distinguir invariantes de paridade de invariantes por compensação de grandezas; demonstrar suficiência além da obstrução. |
+
+Uma retomada próxima pode servir à fluência ou à reconstrução de um argumento. Entretanto, trocar somente números ou nomes não constitui transferência. Não apresentar como investigação inédita resultados que a teoria já demonstrou. No movimento final, reservar ao estudante a identificação da estrutura, estratégia e representação pertinentes.
+
+### 26.4. Refinamento dos cinco movimentos
+
+| Movimento aprovado | Trabalho orientado pelo mestre | Evidência |
+|---|---|---|
+| I — Ler e examinar argumentos | Forma inferencial, verdade das premissas, compatibilidade e dados ausentes; recuperação seletiva de 1.1. | Distinguir validade, solidez e verdade; dar contraexemplo à inferência sem negar indevidamente a conclusão particular. |
+| II — Construir demonstrações | Retirar progressivamente passos fornecidos; diversificar mecanismos além da substituição literal da paridade; integrar casos, existência, unicidade e equivalências. | Argumento completo com domínio, hipótese, cobertura, construção e conclusão exata. |
+| III — Escolher e transformar estratégias | Contrastar via direta, contraposição, contradição e casos; formular negação pertinente; comparar dependências e controlar suposições. Alternar método prescrito e escolha livre. | Selecionar e justificar estratégia, sem exigir classificação exclusiva de provas híbridas. |
+| IV — Refutar, diagnosticar e reconstruir | Separar demonstrar ou refutar, auditar, reparar e reformular; incluir afirmação verdadeira com prova defeituosa, tentativa inconclusiva e condição excessiva. | Localizar falha e seu efeito; preservar a afirmação ao reparar, ou explicitar e provar a nova conjectura. |
+| V — Investigar, demonstrar e caracterizar | Problemas sem técnica anunciada; integrar necessidade, suficiência, impossibilidade, construção e limites. | Investigar e provar caracterizações, distinguir obstrução de solução, demonstrar otimalidade quando solicitada e transferir para estrutura distinta das fichas. |
+
+O maior esforço permanece nos movimentos II, III e IV, sem quotas. A retirada de apoio reduz indicação estratégica, passos intermediários e representações prontas, nunca dados indispensáveis. Equilibrar provas breves para fluência, escolha de via e investigações de maior custo intelectual. Não impor as 50 questões de 1.1 como referência quantitativa.
+
+### 26.5. Investigação integradora: recursos disponíveis e transferência
+
+O mestre estabeleceu, para o jogo irrestrito, N inteiro positivo e sequências finitas inclusive vazias:
+
+- alcançar alvo todo claro é possível exatamente quando a quantidade inicial m de escuras é par;
+- quando possível, o mínimo é m/2;
+- entre configurações arbitrárias, d é a quantidade de discordâncias por posição; possibilidade equivale a d par e o mínimo é d/2 quando possível;
+- no alvo todo claro, cada jogada de uma solução ótima elimina duas escuras;
+- objetivo já alcançado admite zero movimentos; impossibilidade não possui custo mínimo finito.
+
+Esses resultados estão disponíveis para mobilização. A variante que só permite virar fichas vizinhas é uma possibilidade de transferência, não atividade aprovada. Se adotada, definir regras e alvo, separar necessidade de suficiência, conferir os casos de fronteira e demonstrar qualquer conclusão de custo. Não transferir automaticamente a fórmula de mínimo do jogo irrestrito. O procedimento de varredura descrito no §16 é orientação ao autor e ao gabarito; não fornecer a estratégia no enunciado quando ela constitui a decisão avaliada.
+
+O invariante soma menos quantidade de termos também já foi demonstrado. A reapresentação exige trabalho novo, como mudança das regras ou descoberta de outra quantidade conservada, quando se pretende avaliar transferência. Incluir investigação substancialmente distinta das fichas, sem tornar qualquer jogo específico obrigatório.
+
+No gabarito, demonstrar possibilidade, necessidade, suficiência, inexistência e otimalidade conforme o pedido. Uma estratégia de custo conhecido fornece limite superior do mínimo, não prova de optimalidade; é necessário excluir custos menores. Na auditoria de argumentos, não deduzir falsidade da conclusão apenas da falha da justificativa. Para condições de existência e unicidade, verificar tanto admissibilidade quanto exclusão de duas testemunhas distintas.
+
+### 26.6. Recursos auxiliares, fronteiras e representações
+
+O mestre admite propriedades usuais dos inteiros (129–131), explicita classificação par/ímpar (166–186), demonstra o lema do fator par e a paridade do produto de consecutivos (224–228), justifica cancelamento de fator inteiro não nulo (469–475) e utiliza soma de alterações e encadeamento finito sem indução formal. Esses recursos podem ser mobilizados. Justificar outros recursos necessários localmente, sem pressupor álgebra sistemática, divisibilidade, progressões, conjuntos, combinatória ou grafos.
+
+A existência por exclusão da inexistência e a distinção entre garantir, identificar e construir uma testemunha foram introduzidas. Não exigir classificação técnica avançada de construtividade ou lógica intuicionista. O problema dos três cartões admite procedimento de escolha quando os valores são conhecidos: falta de informação não caracteriza por si só uma prova não construtiva.
+
+Representações efetivamente presentes: valorações (79–84), sequência de inferências (98–103), agrupamentos de pontos (190–196), restrições das nove figuras (284–288), formas das condicionais (328–334), alternância em ciclo (404–410), aumentos de fileira (505–510) e estados das fichas (522–537, 545–549, 615–635). São representações autorais ou especificações para interpretação e materialização, não componentes homologados. Diagramas de dependência e árvores de argumentos são opções quando úteis; sua ausência não constitui lacuna do mestre. Não revelar soluções em legendas, destaques ou descrições acessíveis. Preservar alternativa estática para o trabalho central no PDF e a cadeia função → representação → fidelidade → implementação.
+
+### 26.7. Bibliografia efetiva e transferência
+
+O mestre (645–655) declara nove referências: Hammack, Rosen, duas obras de Pólya, Lakatos, Nelsen, Zeitz, Fomin/Genkin/Itenberg e OBMEP 2025. Atribui a adaptação das nove figuras à questão 1 da segunda fase, nível 2, e a do quadro de números ao problema 3 do capítulo 12 de Mathematical Circles. Ambas já integram a teoria. O jogo das fichas não possui atribuição bibliográfica específica estabelecida nesta arquitetura.
+
+Esta sincronização constata as referências declaradas e os desenvolvimentos presentes no mestre, não certifica quais exemplares foram abertos, nem confere novamente páginas ou fidelidade das adaptações. Investigar o corpus prático e formativo por contribuição concreta, recorrendo também ao Drive quando pertinente; resolver toda adaptação, registrar proveniência e distinguir localização de consulta. Não impor quotas bibliográficas.
+
+**Pacote de transferência:** esta revisão 2 e o Texto Mestre Teórico integral na revisão identificada no §26.1, acompanhados das autoridades comuns. O projeto prático pode agora refinar as atividades e elaborar o Prompt-Mestre prático único. Nenhuma questão, resolução, quantidade de exercícios ou edição foi aprovada antecipadamente. Eventual lacuna legítima deve retornar à autoria responsável, com passagem e impacto identificados; preservar o mestre congelado até autorização de reabertura.
+
+**Parecer:** compromissos arquitetônicos preservados, correspondência teórica estabelecida, refinamentos práticos identificados. A arquitetura está apta à transferência para a autoria prática.
 
 ---
 
