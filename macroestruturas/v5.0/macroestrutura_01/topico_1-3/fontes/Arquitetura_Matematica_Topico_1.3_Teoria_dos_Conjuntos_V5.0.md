@@ -4,8 +4,8 @@
 **Macroestrutura 1:** Linguagem, Lógica e Raciocínio Matemático  
 **Natureza:** arquitetura matemática integrada e documento de transferência entre os projetos de autoria teórica e prática  
 **Estatuto:** arquitetura consolidada e autorizada como base de produção, em 1 de janeiro de 2027  
-**Revisão do documento:** 1 — formalização anterior à autoria dos Textos Mestres  
-**Sincronização com o Texto Mestre Teórico de 1.3:** a realizar após sua aprovação.
+**Revisão do documento:** 2 — sincronização arquitetônica com o mestre teórico definitivo, em 1 de janeiro de 2027  
+**Sincronização com o Texto Mestre Teórico de 1.3:** concluída; base de transferência para a autoria prática (ver §26).
 
 ---
 
@@ -21,7 +21,7 @@ O Plano rege o currículo; as Estruturas Canônicas regem a arquitetura; as Dire
 
 Repositório de produção: [plano_estudo_matematico](https://github.com/AlanzitoGameplays/plano_estudo_matematico). Repositório bibliográfico: [plano_estudo_matematico_corpus](https://github.com/AlanzitoGameplays/plano_estudo_matematico_corpus).
 
-Revisão de partida consultada nesta formalização: branch main, commit cbcf7ccd3db4d8414af42ea494f8c9e8d980f81c. Caminhos relativos à raiz do repositório de produção:
+Revisão de partida da formalização: branch main, commit cbcf7ccd3db4d8414af42ea494f8c9e8d980f81c. A revisão 1 foi publicada no commit d3c86eae2b534952a6b9c876983a6d72de7f0f0f (blob 0fb5518d29d46bc2ff23910594dabb375d30299a). A revisão 2 parte do commit 79572e4a1a255e102354798a51cd0bd4cbdcb911, que aprovou o mestre teórico de 1.3. Caminhos relativos à raiz do repositório de produção:
 
 | Autoridade | Caminho | Competência |
 |---|---|---|
@@ -577,7 +577,7 @@ A investigação dos três filtros é uma proposta didática local; não foi est
 
 ## 15. Contrato de entrada prático e relação com a teoria
 
-A prática partirá do mestre de 1.3 efetivamente aprovado, não apenas dos conteúdos planejados. Antes da produção definitiva, sincronizar este documento com a teoria congelada, identificar quais demonstrações e investigações já foram resolvidas e distinguir conhecimentos disponíveis para mobilização de competências ainda a adquirir.
+A prática partirá do mestre de 1.3 definitivo e congelado em 01/01/2027, não apenas dos conteúdos planejados. A sincronização foi concluída nesta revisão (§26), que identifica a teoria disponível, as demonstrações e investigações já resolvidas e os refinamentos da autoria prática. Consultar o mestre integral na revisão indicada no §26.1 e distinguir conhecimentos disponíveis para mobilização de competências ainda a adquirir. A sincronização não aprova antecipadamente as atividades.
 
 A teoria disponibiliza conceitos, procedimentos, provas e estratégias; a prática desenvolve fluência, seleção autônoma, transferência e controle dos argumentos. Não antecipar na teoria todas as estratégias dos problemas práticos. Não corrigir silenciosamente uma lacuna teórica no gabarito.
 
@@ -693,7 +693,7 @@ As pastas foram localizadas em etapa anterior. Se o GitHub retornar ponteiros Gi
 | Fomin, Genkin e Itenberg, Mathematical Circles; Paul Zeitz, The Art and Craft of Problem Solving | Problemas estruturais, mudança de representação e estratégia | Construção de problemas investigativos. |
 | Pólya, Lakatos e Nelsen | Recortes de descoberta, conjectura, refutação e pensamento visual | Qualidade da investigação e legitimidade das representações. |
 
-Na discussão arquitetônica anterior, foram examinados o sumário e passagens de Hammack (incluindo diagramas e famílias indexadas) e Rosen (incluindo §2.2 e provas de identidades). Isso fundamenta sua prioridade, mas não certifica leitura integral nem verificação bibliográfica de todas as obras da tabela. A presente formalização não repetiu essa pesquisa.
+Na discussão arquitetônica anterior, foram examinados o sumário e passagens de Hammack (incluindo diagramas e famílias indexadas) e Rosen (incluindo §2.2 e provas de identidades). Isso fundamenta sua prioridade, mas não certifica leitura integral nem verificação bibliográfica de todas as obras da tabela. A formalização não repetiu essa pesquisa. A bibliografia efetivamente declarada no mestre aprovado encontra-se nas linhas 958–975 e está mapeada no §26.7. A sincronização não certifica reconsulta independente dos exemplares; a prática deverá realizar investigação própria.
 
 Selecionar os mecanismos úteis, sem importar automaticamente o produto cartesiano, sistemas numéricos, paradoxos, famílias infinitas ou contagem avançada presentes em algumas fontes. Distinguir localização, consulta de sumário, exame de conteúdo e contribuição verificada. Identificar proveniência de problemas autênticos, adaptados e originais; resolver novamente cada adaptação, registrar mudanças e evitar atribuições inventadas.
 
@@ -716,7 +716,7 @@ Diferenciar representação já fornecida pelo autor, representação especifica
 
 Nos diagramas de conjuntos como elementos, especificar inequivocamente se um contorno representa um conjunto-objeto ou uma região de inclusão. Nos diagramas de Venn, fixar universo, significado de cada região e indicação de ocupação; não codificar cardinalidades por áreas sem intenção expressa. Nas tabelas, explicitar eixos, marcas, ausências e totalidade dos perfis. Nos diagramas de subconjuntos, conferir rótulos e ligações — a ligação ascendente por adição de um elemento não pode unir subconjuntos incomparáveis.
 
-Para o problema dos três filtros, a especificação matemática é a tabela de oito regiões do §14.2 e as três configurações admissíveis do §14.3. Um diagrama com números ou laboratório interativo poderá ser produzido na edição, se pertinente, a partir dessas informações. A impossibilidade de cardinalidades negativas não deve ser representada como distribuição efetiva de objetos.
+Para o problema dos três filtros, a especificação matemática é a tabela de oito regiões do §14.2 e as três configurações admissíveis do §14.3, efetivamente desenvolvidas no mestre (linhas 839–906), inclusive a atribuição explícita dos registros às regiões e a conferência das seis cardinalidades. Um diagrama com números ou laboratório interativo poderá ser produzido na edição, se pertinente, a partir dessas informações. A impossibilidade de cardinalidades negativas não deve ser representada como distribuição efetiva de objetos.
 
 Não criar seção obrigatória “Visual para HTML”. A autoridade semântica permanece no mestre Markdown/LaTeX. Quando a materialização exigir SVG ou recurso externo, especificar os objetos, relações, dados, rótulos e convenções necessários. Recursos interativos podem enriquecer o HTML, mas a experiência central deve possuir alternativa estática suficiente no PDF. Não homologar componentes nem produzir derivados nesta etapa.
 
@@ -728,7 +728,7 @@ Não fornecer no enunciado, por legenda, cor, preenchimento ou descrição acess
 
 ## 22. Integração da Macroestrutura 1 e transição curricular
 
-O fechamento de 1.3 deverá tornar perceptível a integração de três ações: formular afirmações com precisão, justificá-las ou refutá-las e organizar os objetos em estruturas matemáticas. A investigação dos três filtros é a culminância teórica desse percurso. As atividades finais deverão mobilizar cumulativamente esses recursos, sem criar uma avaliação adicional obrigatória apenas por se tratar do último Tópico da Macroestrutura.
+O fechamento de 1.3 realiza a integração de três ações: formular afirmações com precisão, justificá-las ou refutá-las e organizar os objetos em estruturas matemáticas. A investigação dos três filtros é a culminância teórica desse percurso; o mestre encerra com a transição para 2.1 (linhas 950–956). As atividades finais deverão mobilizar cumulativamente esses recursos, sem criar uma avaliação adicional obrigatória apenas por se tratar do último Tópico da Macroestrutura.
 
 A saída sustenta os 64 Tópicos seguintes. Em 2.1, números naturais, contagem, sucessão, agrupamentos e representações posicionais passam a constituir objetos de estudo sistemático. Os números empregados até aqui foram exemplos familiares e recursos auxiliares. A transição poderá perguntar o que distingue número de numeral, como organizar representações e por que os procedimentos aritméticos funcionam. Não antecipar a construção formal das operações, dos sistemas numéricos ou dos intervalos.
 
@@ -736,12 +736,12 @@ As ideias de domínio e pertinência serão retomadas em 2.9 e 6.1; inclusão e 
 
 ## 23. Obrigações de autoria e fluxo
 
-1. Conferir as autoridades vigentes, o escopo de 1.3 e os mestres definitivos de 1.1 e 1.2.
-2. Investigar as fontes pertinentes e construir os conhecimentos auxiliares legítimos.
-3. Produzir um único Texto Mestre Teórico integrado, orientado por um Prompt-Mestre do Tópico.
-4. Auditar e submeter o mestre à aprovação; registrar sua revisão exata.
-5. Sincronizar este documento com a teoria efetivamente aprovada, mapeando passagens, exemplos realizados, dependências e refinamentos práticos.
-6. Transferir a arquitetura atualizada e o mestre teórico integral ao projeto responsável pela prática; refinar as atividades e elaborar um único Prompt-Mestre prático.
+1. Conferir as autoridades vigentes, o escopo de 1.3 e os mestres definitivos de 1.1 e 1.2 — realizado para a autoria teórica.
+2. Investigar as fontes pertinentes e construir os conhecimentos auxiliares legítimos — realizado para a teoria, com referências declaradas no mestre; a prática deverá investigar suas próprias fontes.
+3. Produzir um único Texto Mestre Teórico integrado, orientado por um Prompt-Mestre do Tópico — concluído.
+4. Auditar e submeter o mestre à aprovação; registrar sua revisão exata — concluído em 01/01/2027.
+5. Sincronizar este documento com a teoria efetivamente aprovada, mapeando passagens, exemplos realizados, dependências e refinamentos práticos — concluído nesta revisão (§26).
+6. Transferir a arquitetura atualizada e o mestre teórico integral ao projeto responsável pela prática; refinar as atividades e elaborar um único Prompt-Mestre prático — etapa seguinte.
 7. Produzir, resolver, auditar e submeter à aprovação o mestre prático com Gabarito Comentado.
 8. Materializar e validar a edição conforme os mestres e o contrato editorial, em tarefa própria.
 
@@ -764,32 +764,196 @@ As etapas descrevem dependências, não documentos administrativos adicionais. A
 | Representações | Correspondência semântica, ocupação de regiões, rótulos e relações de diagramas, ausência de pistas indevidas. |
 | Bibliografia e notação | Acesso real e proveniência; fórmulas e delimitadores, domínios, escopos e hipóteses conferidos. |
 
-A conferência computacional dos três filtros registrada no §14.6 é evidência complementar local. Não certifica a correção dos textos ainda não produzidos, a fidelidade das representações futuras ou a eficácia didática. Auditorias de mestre, edição e aprendizagem são distintas.
+A conferência computacional dos três filtros registrada no §14.6 é evidência complementar local. A aprovação do mestre teórico possui registro próprio em VERSOES.md, com verificações adicionais. A sincronização não certifica a correção da prática ainda não produzida, a fidelidade das representações futuras ou a eficácia didática. Auditorias de mestre, edição e aprendizagem são distintas.
 
 ## 25. Estado, destino e convenção de transferência
 
 | Objeto | Estado nesta revisão |
 |---|---|
-| Arquitetura de 1.3 | Consolidada e autorizada como base de produção. |
-| Texto Teórico de 1.3 | A produzir, auditar e aprovar. |
-| Sincronização com o mestre de 1.3 | A realizar após aprovação do mestre. |
-| Texto Prático e Gabarito Comentado | A produzir após refinamento à luz da teoria aprovada. |
+| Arquitetura de 1.3 | Consolidada em 01/01/2027; revisão 2 sincronizada. |
+| Texto Teórico de 1.3 | Definitivo e congelado em 01/01/2027; commit 79572e4a1a255e102354798a51cd0bd4cbdcb911. |
+| Sincronização com o mestre de 1.3 | Concluída (§26). |
+| Texto Prático e Gabarito Comentado | A produzir, resolver, auditar e aprovar; arquitetura apta à transferência. |
 | Edição integrada | Posterior aos dois mestres autorizados. |
-| Macroestrutura 1 | Tópicos 1.1 e 1.2 concluídos; 1.3 em produção. |
+| Macroestrutura 1 | Produção teórica encerrada: três mestres definitivos e arquiteturas sincronizadas; prática e edição de 1.3 ainda pendentes. |
 
 Pasta de fontes: macroestruturas/v5.0/macroestrutura_01/topico_1-3/fontes/.
 
 Arquivos centrais:
 
-- Arquitetura_Matematica_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md — este documento, revisão 1.
-- Texto_Teorico_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md — nome previsto, ainda não publicado.
+- Arquitetura_Matematica_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md — este documento, revisão 2.
+- Texto_Teorico_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md — publicado e congelado.
 - Texto_Pratico_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md — nome previsto, ainda não publicado.
 
-A arquitetura segue a convenção instituída em 1.1 e praticada em 1.2: um único documento integrado por Tópico, preservado ao lado dos mestres, compartilhado pelos dois projetos. Após a aprovação teórica, atualizar este mesmo arquivo com o identificador Git exato, a correspondência entre conteúdos contratados e passagens efetivas, escolhas autorais realizadas, recursos auxiliares, fronteiras, referências e refinamentos práticos. Preservar a revisão anterior no Git. Não produzir uma arquitetura paralela.
+A arquitetura segue a convenção instituída em 1.1 e praticada em 1.2: um único documento integrado por Tópico, preservado ao lado dos mestres, compartilhado pelos dois projetos. A revisão 2 incorpora no §26 a identificação exata do mestre aprovado, a correspondência entre conteúdos contratados e passagens efetivas, escolhas autorais realizadas, recursos auxiliares, fronteiras, referências e refinamentos práticos. A revisão anterior permanece recuperável pelo commit indicado no §2. Encaminhar o documento e o mestre integral à autoria prática. Não produzir uma arquitetura paralela.
 
 Se a prática revelar lacuna legítima, identificar passagem, impacto e menor intervenção suficiente; devolver à autoria competente antes de alterar silenciosamente um mestre ou contrato aprovado. Alterações substantivas requerem autorização e conferência dos dependentes.
 
 Nesta formalização, preservaram-se as decisões da discussão anterior. As precisões sobre capacidades canônicas, quantificação restrita, vazio, níveis de pertinência, validade dos diagramas, contagem de subconjuntos sem indução e distinção entre distribuições e conjuntos identificados explicitam condições de rigor, sem alterar o percurso. A investigação bibliográfica permanece preliminar. Não se realizou nova auditoria integral dos mestres anteriores, nova validação editorial ou aprovação antecipada de atividades.
+
+## 26. Sincronização com o Texto Teórico definitivo e orientação à autoria prática
+
+### 26.1. Revisão de referência e alcance
+
+**Texto Mestre Teórico:** Texto_Teorico_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md  
+**Aprovação e congelamento:** 01/01/2027.  
+**Commit de aprovação:** 79572e4a1a255e102354798a51cd0bd4cbdcb911.  
+**Blob Git:** 3543be8f4030f43f78b82acd6f1c56b537d03925.  
+**Cópia permanente:** [Texto Mestre Teórico aprovado](https://github.com/AlanzitoGameplays/plano_estudo_matematico/blob/79572e4a1a255e102354798a51cd0bd4cbdcb911/macroestruturas/v5.0/macroestrutura_01/topico_1-3/fontes/Texto_Teorico_Topico_1.3_Teoria_dos_Conjuntos_V5.0.md).
+
+A correspondência confirma o cumprimento das quatro Partes e dos resultados contratados. Não se identifica lacuna arquitetônica que exija reabrir a teoria antes da autoria prática. Permanecem o Tópico integrado sem Blocos, os cinco movimentos práticos, os contratos de entrada e saída, as fronteiras e os graus de compromisso. Os aprofundamentos opcionais efetivamente realizados passam a integrar o repertório disponível, sem transformar todos eles em requisitos autônomos de saída. A autoria prática não precisa repetir cada exemplo nem espelhar a subdivisão da teoria.
+
+O aceite do mestre possui registro próprio em VERSOES.md no commit de aprovação, com conferências matemáticas, notacionais e finitas complementares. A presente sincronização identifica correspondências e refina o contrato de transferência; não executa novamente aqueles testes, não certifica reconsulta integral das fontes e não valida conversão MathML, figuras materializadas, edição ou aprendizagem. O mestre congelado permanece protegido.
+
+### 26.2. Mapa de correspondência com a teoria efetiva
+
+Os intervalos abaixo referem-se ao blob indicado no §26.1, com numeração de linhas do Markdown, não do PDF. O título ou a descrição do desenvolvimento permite localizá-lo independentemente da renderização. Cada linha indica recursos efetivamente disponíveis, não uma quota de atividades.
+
+| Compromisso arquitetônico | Passagem no mestre aprovado | Conhecimento efetivamente construído |
+|---|---|---|
+| §10.1 — constituição | I, “O que sobra depois de uma pergunta”, 10–36 | Seleções sucessivas, cartões versus valores, conjunto versus lista ou sequência, ordem e repetição. |
+| §10.2 — compreensão | I, “Três maneiras de apresentar uma seleção”, 38–66 | Extensão, compreensão restrita, condição versus afirmação universal, mudança de domínio, reticências e universo local. |
+| §10.3 — vazio | I, “Uma seleção sem testemunhas”, 68–85 | Ausência de elementos versus desconhecimento; quantificação restrita e vacuidade em domínio ambiente não vazio. |
+| §10.3 — níveis | I, “Quando a seleção inteira ocupa um lugar”, 87–113 | Conjunto de escolhas, elementos diretos, singleton e três níveis envolvendo o vazio. |
+| §11.1 — inclusão e refutação | II, “A procura de uma exceção”, 117–155 | Objeto arbitrário, pertinência hipotética, testemunha de não inclusão, inclusão do vazio. |
+| §11.2 — pertinência versus inclusão | II, 157–174 | As quatro combinações entre pertinência e inclusão de um conjunto; critério do singleton e mudança de nível. |
+| §11.3 — propriedades | II, 176–188 e 210–218 | Reflexividade, transitividade, informação insuficiente, inclusão própria, testemunha exclusiva e convenções notacionais. |
+| §11.4 — igualdade | II, 190–208 | Extensionalidade, unicidade do vazio, dupla inclusão e testemunha de desigualdade. |
+| §§11.4–11.5 — demonstração | II, “Descobrir a prova que falta”, 220–248 | Igualdade entre ímpares e somas de consecutivos, construção da volta e cadeia de equivalências para inteiros. |
+| §11.5 — condições | II, 250–263 | Inclusão como implicação no domínio, igualdade como bicondicional, necessidade e suficiência, equivalência não necessariamente tautológica. |
+| §12.1 — operações | III, 267–304 | União, interseção, diferença, diferença simétrica e complementar; mudar o universo mantendo o conjunto versus aplicar novamente uma condição. |
+| §12.2 — tabela de pertinência | III, 306–325 | Quatro perfis, prova exaustiva de identidade para diferença simétrica, perfis possíveis versus realizados. |
+| §12.2 — diagramas | III, 327–346 | Venn, Euler, localização dos objetos, ocupação, inclusão própria, conjunto como elemento e disjunção. |
+| §§12.1 e 12.3 — composição | III, 348–368 e 459–470 | Não associatividade da diferença; identidade de cortes sucessivos; transformação da diferença composta. |
+| §12.3 — identidades | III, 370–457 | Comutatividade, associatividade, idempotência, absorção, duas distributividades, leis do vazio/universo, complementação e De Morgan; pertinência arbitrária e casos. |
+| §12.4 — caracterizações | III, 472–505 | Complementação inverte inclusão; inclusão por interseção, união ou diferença; igualdade por diferença simétrica vazia. |
+| §12.5 — decomposição | III, 507–535 | Cobertura, disjunção duas a duas versus interseção total vazia; três regiões da união; quatro e oito perfis. |
+| §12.6 — famílias finitas | III, 537–556 | União existencial e interseção universal, índices, família não vazia com conjuntos repetidos ou vazios, caso de um índice. |
+| §13.1 — conjunto das partes | IV, 560–601 | Todos os subconjuntos, oito escolhas organizadas por inclusão, vazio como elemento, iteração do conjunto das partes. |
+| §13.2 — propriedades | IV, 603–634 | Inclusão preservada e refletida pelo conjunto das partes; identidade da interseção, inclusive caso disjunto. |
+| §13.2 — conjectura da união | IV, 636–664 | Contraexemplo, inclusão sempre válida e igualdade exatamente quando os conjuntos são comparáveis por inclusão; duas provas da necessidade. |
+| §§13.3 e 13.6 — cardinalidade | IV, 666–681 | Contagem sem repetição, inclusão própria finita, conjuntos finitos e infinitos, argumento do sucessor para inteiros positivos. |
+| §13.4 — quantidade de subconjuntos | IV, 683–704 | Decisões binárias, recuperação do registro de escolhas, duplicação, cobertura e injetividade informal da correspondência; caso zero. |
+| §13.5 — contagem por decomposição | IV, 706–734 | Aditividade disjunta, cardinalidade de união, limites e realização de todas as sobreposições de 1 a 6 para tamanhos 6 e 7 em universo de 12. |
+| §13.5 — aplicação externa | IV, “Escolher o que retirar”, 736–758 | Etiquetas de duas casas sobre quatro símbolos, exclusão do 3 e exigência de 2; duas contagens de cinco etiquetas, identidade de diferença relativa; adaptação OBMEP. |
+| §§14.1–14.2 — reconstrução | IV, 760–854 | Relatório dos três filtros; derivação de todas as regiões, união e exterior; exatamente dez registros passam em um ou dois filtros. |
+| §14.3 — necessidade e suficiência | IV, 856–906 | Três distribuições admissíveis, construção por atribuição de registros numerados e verificação de todas as restrições. |
+| §14.4 — informação | IV, 908–924 | Quantidades suficientes ou redundantes, pergunta binária parcialmente informativa, distribuição versus identidade dos registros. |
+| §14.5 — perfis | IV, 926–948 | Perfis como subconjuntos dos nomes dos testes, perfis ocupados, impossibilidade de separar por operações e recíproca. |
+| §22 — fechamento | IV, 950–956 | Integração das três capacidades, independência da quantidade em relação aos objetos e transição de número a numeral em 2.1. |
+
+A correspondência é de conteúdo e função, não de semelhança verbal. Por exemplo, a aditividade de coleções disjuntas é construída na Parte IV, enquanto a cobertura e a disjunção que a fundamentam estão na Parte III. A resolução de um problema de contagem pode mobilizar ambas as Partes.
+
+### 26.3. Escolhas autorais e resultados adicionais disponíveis
+
+| Desenvolvimento efetivo | Consequência para a prática |
+|---|---|
+| Cartões físicos e valores escritos; mudança de universo mantendo o conjunto (28–36, 296–304) | Investigar identidade dos objetos, contagem de distintos e diferença entre redefinir um conjunto e mudar somente o universo; não repetir apenas a mesa de doze cartões. |
+| Quatro combinações de pertinência e inclusão; singleton (157–174) | Construir ou refutar relações com níveis diversos; não usar as chaves como heurística mecânica de classificação. |
+| Informação incompleta sobre inclusão (188) e dupla inclusão por consecutivos (220–232) | Distinguir uma relação garantida de uma relação apenas compatível; mobilizar prova e construção em objetos novos, sem reapresentar a soma de consecutivos como descoberta inédita. |
+| Diferença simétrica como união menos interseção (317–323); cortes compostos (348–368, 459–470) | Trabalhar agrupamentos e equivalência de expressões por pertinência, tabelas ou testemunhas; variar estrutura, não só os elementos das listas. |
+| Inclusão pela inversão dos complementares (472–478) | Selecionar o critério adequado de comparação, com universo comum explicitado; pode ser mobilizado sem redemonstrar a teoria inteira. |
+| Disjunção duas a duas versus interseção total vazia (523–525) | Diagnosticar decomposições que não autorizam soma direta; exigir contraexemplos que respeitem todas as hipóteses. |
+| Família indexada com resultados repetidos (537–554) | Separar o número de índices que satisfazem um critério do número de conjuntos distintos; controlar quantificação sobre índices sem antecipar teoria de funções. |
+| Conjunto das partes: igualdade na união exatamente para conjuntos comparáveis (636–664) | Resultado já demonstrado, inclusive duas vias de necessidade. Utilizá-lo em novas caracterizações, diagnósticos ou construções; não tratá-lo como conjectura inédita. |
+| Sobreposições admissíveis de 1 a 6 em universo de 12 (734) | Disponibiliza o mecanismo de limite e realização para dois conjuntos. Novas tarefas podem variar hipóteses, investigar suficiência ou exigir construção; simples troca numérica é fluência, não transferência. |
+| Etiquetas de duas casas, cinco admissíveis (736–758) | Explorar contagem por complemento e sobreposição em outras seleções; o problema original adaptado e sua solução já estão na teoria. |
+| Três filtros: dez registros em exatamente um ou dois; pergunta binária desigual (854, 922) | Investigar invariância de quantidades e poder informativo de perguntas sem antecipar teoria da informação; separar dado redundante, informação parcial e determinação completa. |
+| Perfis iguais e impossibilidade de separação por operações, com recíproca (926–948) | A impossibilidade já é conhecimento disponível. Uma transferência pode exigir caracterizar seleções realizáveis, construir expressões ou escolher informação nova; não reproduzir a prova da primeira operação que separaria. |
+
+Em particular, o mestre demonstrou, além das propriedades centrais de conjunto das partes, a caracterização
+
+$
+\mathcal P(A\cup B)=\mathcal P(A)\cup\mathcal P(B)
+\iff A\subseteq B\lor B\subseteq A.
+$
+
+Esse aprofundamento, originalmente opcional, está disponível para mobilização. A inclusão sempre válida e a condição necessária e suficiente não devem ser confundidas. A prática pode requerer reconstrução ou aplicação dessa prova, mas não precisa transformar todos os resultados adicionais em exercícios independentes.
+
+Os dois cortes compostos ilustram outra decisão autoral:
+
+$
+(A\setminus B)\setminus C=A\setminus(B\cup C),
+\qquad
+A\setminus(B\setminus C)=(A\setminus B)\cup(A\cap C).
+$
+
+Ambas as identidades estão estabelecidas. A prova de equivalência de pertinência e o controle de agrupamento são as competências transferíveis, não a memorização dessas expressões.
+
+### 26.4. Refinamento dos cinco movimentos práticos
+
+| Movimento aprovado | Trabalho à luz do mestre efetivo | Evidência de aprendizagem |
+|---|---|---|
+| I — Constituir, interpretar e representar conjuntos | Variação de domínio, representação e identidade de objetos; construção de descrições precisas; contraste de níveis, vazio e singleton. | Produzir conjuntos sob condições e interpretar cada símbolo no nível correto; distinguir ausência, desconhecimento e descrição insuficiente. |
+| II — Comparar, caracterizar e demonstrar relações | Inclusão e igualdade sob hipóteses diversas; contraexemplo admissível, condições suficientes, dupla inclusão e inclusão própria. Variar exemplos em relação à mesa e aos consecutivos. | Demonstrar o que é garantido e construir configurações que refutam o que não é; não pressupor existência de elemento arbitrário. |
+| III — Operar, transformar e justificar | Fluência com agrupamento e universo; tabelas e diagramas quando pertinentes; identidades válidas ou falsas, equivalências e reparação; famílias indexadas e decomposições. | Escolher a via de prova, demonstrar generalidade ou produzir contraexemplo; justificar cobertura e disjunção, não só colorir uma região. |
+| IV — Construir subconjuntos e investigar cardinalidades | Seleções restritas, propriedades do conjunto das partes, contagem por decisões e regiões, limites finitos e construções. Explorar resultados adicionais sem importar combinatória formal. | Contar sem omissão/repetição, distinguir níveis, demonstrar condições de existência e realizar limites anunciados. |
+| V — Reconstruir, investigar e generalizar | Problemas com relações, operações ou dados parciais; caracterização, existência, unicidade, indeterminação, limites de informação e construção em estruturas novas. | Decidir representação e método, demonstrar necessidade e suficiência, fornecer testemunhas ou configurações e justificar o alcance exato da informação. |
+
+Preservar maior concentração qualitativa nos movimentos II–IV e maior autonomia no V. Não impor as 50 e 43 questões anteriores, quotas por movimento ou quantidade de diagramas. Distinguir fluência, integração e transferência pelo trabalho efetivamente exigido, não por dificuldade aritmética ou mudança superficial de contexto. A retirada de apoio reduz passos, pistas e representações prontas, nunca dados necessários.
+
+No gabarito, aceitar vias alternativas válidas; distinguir uma enumeração particular de uma prova geral, uma condição necessária de uma suficiente e uma construção de uma caracterização completa. Uma conclusão universal exige cobertura de todos os perfis admissíveis ou argumento por objeto arbitrário. Uma afirmação de indeterminação exige configurações distintas que satisfaçam todos os dados e discordem precisamente na grandeza ou relação perguntada.
+
+### 26.5. Investigação integradora, transferência e contrato negativo
+
+A teoria estabeleceu e construiu explicitamente as três distribuições do §14.3. Para os dados de 14 registros, tamanhos 10, 8 e 7 e interseções binárias 6, 5 e 4, estão disponíveis:
+
+- as oito cardinalidades regionais como funções de $t=|A\cap B\cap C|$;
+- possibilidade exatamente para $t\in\{2,3,4\}$, com atribuição explícita de registros distintos e conferência das seis restrições;
+- união de cardinalidade $10+t$, exterior de cardinalidade $4-t$ e exatamente dez registros em um ou dois filtros;
+- determinação de todas as cardinalidades conhecendo $t$, a cardinalidade da união ou a do exterior; a quantidade constante de dez registros em um ou dois filtros é redundante;
+- uma resposta à pergunta sobre existência de registro exterior: “não” determina $t=4$, “sim” mantém $t=2$ ou $t=3$;
+- a troca de dois registros em regiões distintas como demonstração de que a distribuição não identifica os elementos;
+- correspondência entre os oito perfis possíveis e $\mathcal P(\{\alpha,\beta,\gamma\})$, com nomes distintos dos critérios, mesmo quando seus conjuntos coincidam;
+- impossibilidade de distinguir registros com o mesmo perfil usando expressões finitas construídas apenas dos filtros e operações no universo fixo; perfis distintos são distinguidos por algum filtro.
+
+Esses resultados são conhecimentos disponíveis, não problemas novos a ocultar. Uma retomada próxima pode servir para consolidar a reconstrução e a prova de suficiência. No movimento V, preservar pelo menos uma investigação estruturalmente diferente da reconstrução dos três filtros e das consultas fixas já desenvolvidas em 1.1–1.2.
+
+Possibilidades de autoria, não atividades aprovadas:
+
+- Reconstruir pares de conjuntos a partir de resultados de operações (por exemplo, união, interseção e diferença), investigar condições de compatibilidade e se a reconstrução é única. O autor deve demonstrar necessidade, construção e unicidade ou fornecer duas realizações quando não houver determinação.
+- Investigar seleções que podem ser expressas a partir de critérios já fornecidos. Para uma família finita não vazia de critérios num universo fixo, a união das regiões completas correspondentes a perfis escolhidos fornece uma construção quando cada perfil realizado é aceito por inteiro ou rejeitado por inteiro. A impossibilidade de separar perfis iguais vem da teoria; a construção de uma expressão para uma seleção admissível pode ser trabalho novo. Caso nenhuma região seja escolhida, o vazio pode ser obtido como $A\setminus A$ de um critério disponível. Essa via é uma orientação de autoria/gabarito, não uma fórmula a antecipar no enunciado. Não exigir classificação sistemática de álgebras booleanas, funções booleanas, relações de equivalência ou contagem de todas as expressões.
+- Investigar famílias de subconjuntos com exigências sobre elementos, comparabilidade ou operações, escolhendo representações e demonstrando que nenhuma seleção admissível foi omitida. Evitar exigir coeficientes binomiais ou técnicas combinatórias futuras.
+
+As escolhas definitivas dependerão da investigação do corpus e da resolução independente. Não converter sugestões em exercícios obrigatórios. O foco é a autonomia matemática, e não antecipar o currículo de 9.1–9.6.
+
+Recursos auxiliares legítimos: paridade e múltiplos de 4 com justificativa local (127–129, 220–248); propriedades elementares da ordem de inteiros (248, 679); contagem de objetos distintos, concatenação disjunta e duplicação de escolhas em lista finita (668–734); aritmética inteira e transformações literais simples (797–834). A teoria admite a formação do conjunto das partes (564–570); não demonstra axiomas de existência conjuntista. As famílias são finitas, com pelo menos um índice. Não pressupor indução formal, produto cartesiano, função, bijeção formal, intervalos reais, estruturas de ordem, partições gerais, inclusão-exclusão sistemática ou cardinalidade infinita.
+
+### 26.6. Representações efetivas e controle da fidelidade
+
+O mestre utiliza tabelas e especificações textuais suficientemente determinadas. As seguintes passagens são referências concretas para a autoria prática e posterior edição, não um catálogo de componentes homologados:
+
+| Passagem | Representação e função |
+|---|---|
+| 95–113 | Coleção de escolhas e tabela de elementos diretos; distinção de níveis e vazio. |
+| 161–166 | Quatro combinações entre pertinência e inclusão. |
+| 310–315 | Tabela completa de perfis de dois conjuntos e operações. |
+| 329–346 | Especificações de Venn e Euler para a mesa; ocupação e inclusão própria; conjunto como objeto versus região. |
+| 574–587 | Oito subconjuntos em quatro andares, 12 ligações por adição de uma peça; tabela suficiente para materialização. |
+| 687–704 | Duplicação de escolhas por presença/ausência do novo elemento. |
+| 712–718 | Regiões disjuntas da união e contagem. |
+| 744–756 | Grade de etiquetas de duas casas e duas decomposições de contagem. |
+| 841–866 | Tabela das oito regiões, instrução de diagrama triplo e três distribuições. |
+| 876–898 | Atribuição de registros às regiões e conferência das cardinalidades. |
+| 912–916, 930–948 | Informação determinada, perfis e ocupação; limite de distinção. |
+
+Distinguir rótulo de região vazia, como $\varnothing$ sob convenção explícita, de objeto rotulado $\varnothing$ pertencente a uma coleção. A ausência de rótulo num diagrama de dados incompletos não implica cardinalidade zero. No diagrama de subconjuntos, cada uma das 12 ligações une escolhas que diferem por uma adição; cruzamentos não são novos vértices. Para o diagrama dos três filtros, o mestre especifica $A$ acima, $B$ abaixo à esquerda e $C$ abaixo à direita (852); preservar a correspondência entre rótulo, perfil e região, independentemente do arranjo gráfico autorizado.
+
+Na prática, oferecer tabela ou figura quando a leitura for a competência avaliada e solicitar construção ou escolha quando a representação constituir o trabalho matemático. Não antecipar por marca, legenda, ordenação, destaque ou descrição acessível a região, a testemunha ou a decomposição que o estudante deverá descobrir. O conteúdo matemático deve ser recuperável no PDF estático; recursos interativos são opções posteriores. Não criar “Visual para HTML” obrigatório, nem promover componentes ou editar derivados nesta sincronização.
+
+### 26.7. Bibliografia efetiva e pacote de transferência
+
+O mestre declara onze referências (958–975). As cinco do núcleo de conjuntos e demonstrações são Hammack (cap. 1 e cap. 8), Rosen (§§2.1–2.2), Iezzi e Murakami (cap. II), Levin (§1.5) e OpenStax Contemporary Mathematics (§1.3). As demais são Baldin e Silva (resolução de problemas da OBMEP), Fomin/Genkin/Itenberg (separação de escolhas), Zeitz (contagem de subconjuntos), Pólya (reexame de solução), Lakatos (refutação) e Nelsen (pensamento visual).
+
+A adaptação declarada em 736–758 e 970 provém da questão 16 da primeira fase da OBMEP 2012, nível 2, por meio de Baldin e Silva, Resolução de problemas na sala de aula, vol. 1, §2.6, pp. 42–43. O mestre altera o universo para etiquetas de duas casas com quatro símbolos, permitindo zero inicial, e pede identificação e contagem. A prática deverá investigar fontes próprias, resolver novamente toda adaptação e registrar mudanças e proveniência. Não atribuir ao corpus o problema dos três filtros sem fonte específica estabelecida. A presença das onze referências é evidência textual de contribuições declaradas, não certificação independente de acesso às cópias ou fidelidade de cada recorte. Manter as vias de acesso do §20, inclusive Drive quando o GitHub oferecer apenas apontadores LFS. Não impor quotas de fontes.
+
+**Pacote de transferência:** esta revisão 2 da arquitetura e o Texto Mestre Teórico integral na revisão do §26.1, juntamente com as autoridades comuns vigentes. Não se necessita de documento paralelo. O projeto prático pode refinar atividades e elaborar o Prompt-Mestre prático único. Nenhuma questão, quantidade, resolução ou edição é aprovada antecipadamente. Eventual lacuna real deve retornar à autoria competente com passagem, impacto e intervenção mínima identificados, preservando o mestre congelado até decisão autorizada.
+
+### 26.8. Encerramento da produção teórica da Macroestrutura 1
+
+A Macroestrutura 1 possui os três mestres teóricos definitivos e as respectivas arquiteturas de transferência preservadas. As revisões dos dois primeiros Tópicos estão identificadas no §2; a de 1.3, no §26.1. A continuidade está efetivamente construída: afirmações e condições (1.1), razões e caracterizações (1.2), coleções, operações e estruturas (1.3). O último desenvolvimento teórico prepara a distinção entre quantidade, objeto contado e numeral, sem antecipar o estudo de sistemas de numeração de 2.1.
+
+**Parecer:** correspondência matemática estabelecida, escolhas autorais registradas, contratos preservados e refinamentos práticos identificados. A arquitetura de 1.3 está apta à transferência, e a produção teórica da Macroestrutura 1 encontra-se encerrada no escopo dos mestres aprovados e sincronizações arquitetônicas. Esse marco não aprova a prática ainda inexistente de 1.3, não congela sua edição e não certifica aprendizagem efetiva. Não criar avaliação independente ou nova etapa administrativa obrigatória para encerrar a Macroestrutura.
 
 ---
 
