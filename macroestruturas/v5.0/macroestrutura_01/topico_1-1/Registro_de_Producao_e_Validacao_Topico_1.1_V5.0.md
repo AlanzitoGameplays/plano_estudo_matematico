@@ -1,7 +1,7 @@
 # Tópico 1.1 — Linguagem e Lógica Matemática
 ## Registro de produção e validação · V5.0 · Revisão 1
 
-**29 de dezembro de 2026 · Candidato Validado à Edição Definitiva.** Primeira edição regular integrada da Macroestrutura 1. O estado pretendido foi alcançado para a revisão abaixo. Os três pareceres são favoráveis. A decisão de aprovação definitiva e congelamento cabe ao responsável pelo Plano.
+**1 de janeiro de 2027 · Definitivo e congelado · Revisão 1.** Primeira edição regular integrada da Macroestrutura 1. A revisão validada em 29 de dezembro de 2026 recebe aceite no encerramento da Macroestrutura 1, autorizado pelo responsável após parecer favorável. Os três pareceres permanecem vinculados aos arquivos identificados neste registro.
 
 [PDF oficial](Topico_1.1_Linguagem_e_Logica_Matematica_V5.0.pdf) · [HTML](Topico_1.1_Linguagem_e_Logica_Matematica_V5.0.html) · [CSS](Topico_1.1_Linguagem_e_Logica_Matematica_V5.0.css)
 
@@ -91,4 +91,4 @@ python -B producao/navegar.py
 | producao/conferir.py | `e50b975ff19027d6a6f0eae3139ddb9ca9bcb069` |
 | producao/navegar.py | `afd5170027afbae430d1c2adf7f2a8bd9e8a8445` |
 
-Uma reemissão pode mudar metadados e identificador. O parecer é específico à emissão registrada. Aprovação definitiva e congelamento permanecem pendentes de decisão explícita.
+Uma reemissão pode mudar metadados e identificador. O parecer é específico à emissão registrada. A aprovação definitiva e o congelamento desta revisão foram registrados em 01/01/2027. Os derivados publicados permanecem byte a byte inalterados; a identificação da capa conserva o estado da emissão auditada.
